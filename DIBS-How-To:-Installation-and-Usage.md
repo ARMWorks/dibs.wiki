@@ -1,4 +1,4 @@
-##DIBS How-To - Installation and Usage##
+##DIBS How-To: Installation and Usage##
 
 DIBS is the Debian Image Build System, a script for quickly and simply creating a Debian roof filesystem image or tarball for your embedded project.
 

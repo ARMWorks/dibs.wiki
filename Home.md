@@ -1,6 +1,6 @@
 ##DIBS How-To - Installation and Usage##
 
-DIBS is the Debian Image Build System, a script for quickly and simply creating a Debian roofs image or tarball for your embedded project.
+DIBS is the Debian Image Build System, a script for quickly and simply creating a Debian roof filesystem image or tarball for your embedded project.
 
 ###Prerequisites###
 * Linux Debian Build Environment (Virtual Machine is fine)
@@ -13,7 +13,7 @@ You will first need to install a couple packages on your Debian system if they a
 
     $ sudo apt-get install deboostrap qemu-user-static
 
-You can now download DIBS.and enter its directory.
+You can now download DIBS and enter it's directory.
 
     $ git clone https://github.com/ARMWorks/dibs.git
     $ cd dibs
@@ -29,12 +29,12 @@ First you will want to set the config file to the board you are using, in this c
 On success it will say something like _${DIBS}/targets/nanopi.conf copied to nanopi.conf_.
 
 ####Build Image####
-This will download all the packages for your Debian image, and creates a .img file, which will be used for other commands, such as creating a tarball of the files, or mounting and editing of the files. This command make take some time as it downloads and configures everything needed.
+This will download all the packages for your Debian image, and creates an .img file, which will be used for other commands, such as creating a tarball of the files, or mounting and editing of the files. As such this command is required to be run before the others. The process may take some time as it downloads and configures everything needed.
 
     $ ./dibs.sh nanopi build
 
 ###Usage###
-From here you can do several things, create your tarball or xz archive, edit the filesystem in a shell environment, even use qemu to emulate the system running (Be aware this will trigger any first boot scripts, so it is just for testing).
+From here you can do several things, create your tarball or xz archive, edit the filesystem in a shell environment, even use qemu to emulate the system running (Be aware this will trigger any first boot scripts, so it is just for testing, and my require additional setup).
 
 ####Create Tar or XZ Archive####
 Once the image is built, you can create a tarball or tar.xz archive from the files with in, this is useful for the NanoPi as you can extract it directly to the SD Card.

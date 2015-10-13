@@ -3,6 +3,7 @@ DIBS is the _Debian Image Build System_, a script for quickly and simply creatin
 ###What you need###
 * Linux Debian Build Environment (Virtual Machine is fine)
     * Git installed on your system (sudo apt-get install git)
+    * Tip: If you have a clean Debian VM, make a copy for each project and avoid problems with $PATH and conflicts with tool chains.
 * [DIBS](https://github.com/ARMWorks/dibs)
     * Review of the [README.md](https://github.com/ARMWorks/dibs/blob/master/README.md)
 

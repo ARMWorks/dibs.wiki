@@ -10,7 +10,7 @@ DIBS is the _Debian Image Build System_, a script for quickly and simply creatin
 ###Installing###
 Install or update the _debootstrap_ and _qemu-user-static_ packages on your Debian
 
-    $ sudo apt-get install deboostrap qemu-user-static
+    $ sudo apt-get install debootstrap qemu-user-static
 
 Download DIBS and cd into it's directory.
 

@@ -10,5 +10,6 @@ For Systemd you will need to insure these options have been compiled in with you
 If you don't have other means of dealing with the devices, you'll need to make sure these options are compiled in.
 
 * Device Drivers --->
- * [*] Maintain a devtmpfs filesystem to mount at /dev
+ * Generic Driver Options -->
+   * [*] Maintain a devtmpfs filesystem to mount at /dev
      * [*]   Automount devtmpfs at /dev, after the kernel mounted the rootfs

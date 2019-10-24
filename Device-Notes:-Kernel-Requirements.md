@@ -1,4 +1,5 @@
-###Kernel Config Options
+### Kernel Config Options
+
 For Systemd you will need to insure these options have been compiled in with your kernel.
 
 * File Systems --->

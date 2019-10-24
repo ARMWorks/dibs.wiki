@@ -1,4 +1,4 @@
-###Kernel Config Options###
+###Kernel Config Options
 For Systemd you will need to insure these options have been compiled in with your kernel.
 
 * File Systems --->
@@ -6,7 +6,7 @@ For Systemd you will need to insure these options have been compiled in with you
 
 * General Setup --->
  * [*] open by fhandle syscalls
-
+ * [ disabled ] Initial RAM filesystem and RAM disk (initramfs/initrd) support
 If you don't have other means of dealing with the devices, you'll need to make sure these options are compiled in.
 
 * Device Drivers --->
